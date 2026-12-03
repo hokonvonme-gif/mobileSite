@@ -43,14 +43,12 @@ img{display:block;max-width:100%}
 .ir svg{width:18px;height:18px;color:var(--a);flex-shrink:0}
 .ir .l{color:var(--g);font-weight:600}
 .st{font-size:17px;font-weight:700;margin:24px 0 14px}
-.doms{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:420px){.doms{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:520px){.doms{grid-template-columns:repeat(5,1fr)}}
-.dom{background:var(--c);border-radius:18px;padding:16px 8px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.06);display:flex;flex-direction:column;align-items:center;min-height:118px;justify-content:center;transition:transform .15s,box-shadow .15s}
+.doms{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start}
+.dom{background:var(--c);border-radius:18px;padding:14px 8px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.06);display:flex;flex-direction:column;align-items:center;width:96px;min-height:118px;justify-content:center;transition:transform .15s,box-shadow .15s;flex:0 0 96px;box-sizing:border-box}
 .dom:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
-.di{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--a));display:flex;align-items:center;justify-content:center;margin-bottom:10px;color:#fff}
+.di{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--a));display:flex;align-items:center;justify-content:center;margin-bottom:10px;color:#fff;flex-shrink:0}
 .di svg{width:22px;height:22px}
-.dom span{font-size:11.5px;font-weight:600;line-height:1.3}
+.dom span{font-size:11.5px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word;max-width:100%}
 .card{background:var(--c);border-radius:16px;padding:16px;margin-bottom:12px;border:1px solid rgba(0,0,0,.04);box-shadow:0 4px 16px rgba(0,0,0,.06);display:flex;gap:14px;align-items:flex-start;transition:transform .15s}
 .card:hover{transform:translateY(-1px)}
 .ci{width:48px;height:48px;border-radius:50%;background:var(--p);color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
